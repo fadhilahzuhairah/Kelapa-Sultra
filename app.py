@@ -61,7 +61,8 @@ section[data-testid="stSidebar"] { background:#ffffff; border-right:1px solid #e
     unsafe_allow_html=True,
 )
 
-DATA = Path(__file__).parent / "data"
+# Semua file data berada sejajar dengan app.py di root repository
+DATA = Path(__file__).resolve().parent
 
 
 @st.cache_data
@@ -120,7 +121,11 @@ def gaya(fig, h=360):
 try:
     cells, met, imp, kab_sum, geo_kab, perb = load()
 except FileNotFoundError as e:
-    st.error(f"Berkas data tidak ditemukan: {e}. Pastikan folder `data/` ikut di-push ke GitHub.")
+    st.error(
+        f"Berkas data tidak ditemukan: {e}. "
+        "Pastikan file tersebut sudah di-upload ke GitHub "
+        "dan berada di folder yang sama dengan app.py."
+    )
     st.stop()
 
 # ---------------- Sidebar ----------------
