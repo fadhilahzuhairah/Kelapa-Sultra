@@ -1,0 +1,4 @@
+,OA,Kappa,Precision/UA (kelapa),Recall/PA (kelapa),F1 (kelapa)
+Random Forest,0.948,-0.004,0.0,0.0,0.0
+CART,0.7067,-0.0116,0.0436,0.2329,0.0734
+SVM (RBF),0.5764,0.0063,0.0531,0.4452,0.095

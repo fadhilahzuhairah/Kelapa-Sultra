@@ -1,0 +1,5 @@
+Keterangan,Jumlah sel,Luas (ha),Luas (km2)
+Luas kelapa pada label (sel valid),462,15420.0,154.2
+"Luas kelapa pada label (seluruh grid, termasuk sel tanpa citra)",1962,15840.0,158.4
+Estimasi luas prediksi (sel prediksi x rata-rata luas per sel kelapa),320,5711.0,57.1
+Batas atas (sel prediksi dianggap kelapa penuh),320,39315.0,393.2

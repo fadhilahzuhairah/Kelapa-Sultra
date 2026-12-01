@@ -1,0 +1,36 @@
+{
+  "threshold": 0.5,
+  "min_frac": 0.05,
+  "split_mode": "blok",
+  "mean_pos_ha": 17.848101265822784,
+  "best_params": {
+    "max_depth": "15",
+    "max_features": "0.5",
+    "min_samples_leaf": "5",
+    "n_estimators": "200"
+  },
+  "oa": 0.948034188034188,
+  "kappa": -0.0039562107088664256,
+  "cm": [
+    [
+      2773,
+      6
+    ],
+    [
+      146,
+      0
+    ]
+  ],
+  "fitur": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "NDVI",
+    "GNDVI",
+    "EVI",
+    "DEM"
+  ],
+  "n_valid": 9775,
+  "n_grid": 10000
+}
